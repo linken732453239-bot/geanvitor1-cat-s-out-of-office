@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. Cat's Out-of-Office is officially over.",
-    "My work here is done: Cat's Out-of-Office failed, so I'm out.",
-    "Effective immediately: Cat's Out-of-Office resigns, no notice period.",
-    "The Cat's Out-of-Office experiment ends today. Goodbye.",
-    "One line: Cat's Out-of-Office didn't work. Resigned.",
-    "I'm leaving because Cat's Out-of-Office asked too much of me.",
-    "Cat's Out-of-Office can keep itself. I'm done.",
-    "Final answer on Cat's Out-of-Office: walk away.",
-    "Resigning from Cat's Out-of-Office, effective before next meeting.",
-    "Cat's Out-of-Office was the problem. This line is my notice.",
+    "I'm away. The cat is running the house. It has not decided to answer you.",
+    "Your email was received, sat on, and ignored. The cat thanks you.",
+    "Out of office. I'm on vacation. The cat is judging your inbox.",
+    "The owner is away. The cat will reply after its nap. There are many naps.",
+    "Your message was filed under 'things that can wait'. The cat filed it. It is a cat.",
+    "I'm out. The cat is in. It will not reply. It will stare through the screen.",
+    "Thank you for your email. The cat read it. The cat did not care.",
+    "Away from keyboard. The cat is on the keyboard. It sends its regards.",
+    "Your request reached the cat. The cat is considering ignoring it.",
+    "Out of office until further notice. The cat has further notice. It won't tell you.",
 ]
 
 if __name__ == "__main__":
